@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ | Arwa Ahmed Portfolio</title>
+  <meta name="description" content="Frequently asked questions about the project structure and deployment." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">Arwa Ahmed</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Toggle navigation">Menu</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="activities.html">Activities</a></li>
+        <li><a class="active" href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <h1 class="section-title">Frequently Asked Questions</h1>
+      <p class="section-sub">Click any question to expand the answer.</p>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" type="button">Does this project require a backend server?</button>
+          <div class="faq-answer">No. All pages run as static HTML, CSS, and JavaScript files and store form submissions in localStorage.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">How is it published online?</button>
+          <div class="faq-answer">Push the files to a public GitHub repository, then enable GitHub Pages from Settings > Pages on the main branch root.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">How are page layouts kept consistent?</button>
+          <div class="faq-answer">Every page shares a single stylesheet in css/style.css, a unified navigation bar, and a shared footer.</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>Arwa Ahmed — Front-End Web Project</span>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="activities.html">Activities</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
